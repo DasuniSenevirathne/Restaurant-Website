@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">Bella <span>Vista</span></div>
+            <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+            <nav id="primary-navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#hours">Hours</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Authentic Italian Style</h1>
+            <p>Experience the taste of Italy in every bite</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <main id="main">
+    <div class="container">
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>Our Specialties</h2>
+            <div class="menu-items">
+                <div class="menu-item">
+                    <img src="images/images.jpeg" alt="Margherita Pizza">
+                    <div class="menu-item-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Classic pizza with tomato sauce, fresh mozzarella, and basil</p>
+                        <p class="price">$14.99</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/images 2.jpeg" alt="Pasta Carbonara">
+                    <div class="menu-item-content">
+                        <h3>Pasta Carbonara</h3>
+                        <p>Spaghetti with creamy sauce, pancetta, and parmesan cheese</p>
+                        <p class="price">$16.99</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <img src="images/download.jpeg" alt="Tiramisu">
+                    <div class="menu-item-content">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone cream</p>
+                        <p class="price">$8.99</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours Section -->
+        <section id="hours">
+            <h2>Opening Hours</h2>
+            <table class="hours-table">
+                <tr>
+                    <th>Day</th>
+                    <th>Hours</th>
+                </tr>
+                <tr>
+                    <td>Monday - Thursday</td>
+                    <td>11:00 AM - 10:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday - Saturday</td>
+                    <td>11:00 AM - 11:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td>12:00 PM - 9:00 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/images (1).jpeg" alt="Restaurant Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/download (1).jpeg" alt="Chef Preparing Food">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/images (2).jpeg" alt="Featured Dish">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-details">
+                    <h3>Get In Touch</h3>
+                    <ul>
+                        <li><i>📍</i> 123 Main Street, Cityville</li>
+                        <li><i>📞</i> (555) 123-4567</li>
+                        <li><i>✉️</i> info@bellavista.com</li>
+                        <li><i>🕒</i> Open 7 days a week</li>
+                        <li><i>🍝</i> Reservations recommended on weekends</li>
+                    </ul>
+                    <p class="muted">Prefer to send a message? Use the form.</p>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form id="contact-form" class="contact-form" aria-label="Contact form">
+                        <label for="contact-name">Name</label>
+                        <input id="contact-name" name="name" required>
+
+                        <label for="contact-email">Email</label>
+                        <input id="contact-email" name="email" type="email" required>
+
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div class="modal" id="reservation-modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="reservation-title">
+            <button class="modal-close" aria-label="Close reservation dialog">×</button>
+            <h3 id="reservation-title">Make a Reservation</h3>
+            <form id="reservation-form">
+                <label for="res-name">Name</label>
+                <input id="res-name" name="name" required>
+
+                <label for="res-email">Email</label>
+                <input id="res-email" name="email" type="email" required>
+
+                <label for="res-date">Date</label>
+                <input id="res-date" name="date" type="date" required>
+
+                <label for="res-time">Time</label>
+                <input id="res-time" name="time" type="time" required>
+
+                <label for="res-party">Party size</label>
+                <input id="res-party" name="partySize" type="number" min="1" value="2" required>
+
+                <button type="submit" class="btn">Request Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+        <p id="footer-text">&copy; <span id="year">2023</span> Bella Vista Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
