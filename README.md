@@ -2,13 +2,6 @@ How to add your own photos
 
 This project currently uses local placeholder SVG images. To use your own photos, replace the files in the `images/` folder or update the `src` attributes in `index.html`.
 
-Recommended filenames (current placeholders):
-- images/placeholder-pizza.svg  -> replace with your pizza image (e.g., pizza.jpg)
-- images/placeholder-pasta.svg  -> replace with your pasta image
-- images/placeholder-dessert.svg -> replace with your dessert image
-- images/placeholder-interior.svg -> replace with interior photo
-- images/placeholder-chef.svg -> replace with chef photo
-
 Tips:
 - Keep the same filenames to avoid editing HTML. If you prefer different names, update the `src` attributes in `index.html` accordingly.
 - For best quality, use images at least 1200px wide and save them as .jpg or .png.
